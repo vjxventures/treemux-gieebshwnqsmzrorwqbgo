@@ -11,7 +11,17 @@ export default function Home() {
 
   useEffect(() => {
     setMounted(true);
-  }, []);
+
+    const handleKeyPress = (e: KeyboardEvent) => {
+      if (e.code === "Space" || e.code === "Enter") {
+        e.preventDefault();
+        handleClick();
+      }
+    };
+
+    window.addEventListener("keydown", handleKeyPress);
+    return () => window.removeEventListener("keydown", handleKeyPress);
+  }, [clicks]);
 
   const handleClick = () => {
     setClicks(clicks + 1);
@@ -48,7 +58,7 @@ export default function Home() {
             {currentMessage}
           </h1>
           <p className="text-xl md:text-2xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto">
-            Click the button below to greet the world in different languages
+            Click the button or press Space/Enter to greet the world in different languages
           </p>
         </div>
 
