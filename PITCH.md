@@ -1,0 +1,3 @@
+# Hello World - Multilingual Greetings
+
+A beautifully crafted interactive landing page that transforms the classic "Hello World" into a celebration of global connectivity. With smooth animations and an elegant gradient design, users can cycle through greetings in 8 different languages (English, French, Spanish, Italian, German, Japanese, Chinese, and Korean) with each click or keystroke. The counter tracks every greeting sent, creating an engaging experience that combines simplicity with delightful interactivity, making it perfect for demonstrating modern web development capabilities with Next.js, TypeScript, and shadcn/ui.
